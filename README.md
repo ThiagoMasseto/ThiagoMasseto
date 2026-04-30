@@ -1,4 +1,4 @@
-# 👨‍💻 Thiago de Almeida
+# 👨‍💻 Thiago de Almeida Masseto
 
 🎓 Estudante de Desenvolvimento de Sistemas
 💡 Focado em Back-end, mas com conhecimento em Front-end
