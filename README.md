@@ -23,7 +23,6 @@ Sou estudante de **Desenvolvimento de Sistemas** com foco principal em **Back-en
 Além da base sólida em **Python (FastAPI)**, **Java** e **SQL**, também desenvolvo aplicações **Mobile com Flutter/Dart** e interfaces **Web modernas com TypeScript/Next.js, HTML, CSS e JavaScript**, o que me dá uma visão completa do ciclo de desenvolvimento de software.
 
 - 🔭 **Trabalhando/Estudando:** APIs REST, arquitetura de projetos back-end, integração full-stack e aplicativos Flutter.
-- 🎯 **Objetivo:** Atuar como desenvolvedor criando sistemas robustos, seguros e de alto impacto.
 
 ---
 
@@ -76,7 +75,6 @@ I am a **Systems Development** student focused on **Back-end development**, pass
 Alongside a solid foundation in **Python (FastAPI)**, **Java**, and **SQL**, I also build **Mobile apps with Flutter/Dart** and **modern Web interfaces with TypeScript/Next.js, HTML, CSS, and JavaScript**, giving me an end-to-end perspective on software development.
 
 - 🔭 **Focusing on:** REST APIs, back-end architecture, full-stack integration, and Flutter apps.
-- 🎯 **Goal:** Become a well-rounded developer building robust, secure, and impactful systems.
 
 ### 🚀 Highlighted Repositories
 
