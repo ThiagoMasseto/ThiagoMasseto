@@ -63,7 +63,7 @@ Além da base sólida em **Python (FastAPI)**, **Java** e **SQL**, também desen
 | **[brasa-e-grao](https://github.com/ThiagoMasseto/brasa-e-grao)** | `Next.js` `TypeScript` | Aplicação web moderna desenvolvida com Next.js App Router e TypeScript. |
 | **[Forum-web](https://github.com/ThiagoMasseto/Forum-web)** | `Python` `FastAPI` `Jinja2` | Fórum web com operações CRUD completas (criar, listar, editar e excluir posts). |
 | **[painel-dashboard](https://github.com/ThiagoMasseto/painel-dashboard)** | `HTML5` `CSS3` | Dashboard administrativo responsivo (*EduStock*) para visão geral de inventário acadêmico. |
-| **[RavenaStore](https://github.com/ThiagoMasseto/RavenaStore)** | `HTML5` `CSS3` `JS Vanilla` | Landing page institucional responsiva com animações via `IntersectionObserver`. |
+| **[Banco SPX (Sistema Bancário)](https://github.com/kurachix/Projeto-SistemaBancario)** | `Python` `POO` | Sistema bancário em equipe aplicando POO (abstração, herança, polimorfismo, encapsulamento, composição e extrato). |
 
 ---
 
@@ -84,6 +84,7 @@ Alongside a solid foundation in **Python (FastAPI)**, **Java**, and **SQL**, I a
 - **[patrimoniosenai](https://github.com/ThiagoMasseto/patrimoniosenai)** — Inventory management mobile app with `GetX` & REST API integration (`Flutter`, `Dart`).
 - **[brasa-e-grao](https://github.com/ThiagoMasseto/brasa-e-grao)** — Modern web application (`Next.js`, `TypeScript`).
 - **[Forum-web](https://github.com/ThiagoMasseto/Forum-web)** — Full CRUD web forum (`Python`, `FastAPI`, `Jinja2`).
+- **[Banco SPX (Banking System)](https://github.com/kurachix/Projeto-SistemaBancario)** — Team-built banking system in `Python` applying OOP principles (abstraction, inheritance, polymorphism, encapsulation, and composition).
 
 ---
 
