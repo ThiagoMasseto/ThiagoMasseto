@@ -89,8 +89,11 @@ Alongside a solid foundation in **Python (FastAPI)**, **Java**, and **SQL**, I a
 ## 📊 Estatísticas / GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=ThiagoMasseto&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="ThiagoMasseto GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThiagoMasseto&layout=compact&langs_count=8&theme=tokyonight" alt="Top Languages" />
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ThiagoMasseto&theme=tokyonight" alt="ThiagoMasseto GitHub Stats" />
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ThiagoMasseto&theme=tokyonight" alt="Top Languages" />
+</div>
+<div align="center">
+  <img height="165em" src="https://streak-stats.demolab.com/?user=ThiagoMasseto&theme=tokyonight" alt="ThiagoMasseto GitHub Streak" />
 </div>
 
 ---
