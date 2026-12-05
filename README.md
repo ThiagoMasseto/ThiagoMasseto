@@ -2,7 +2,7 @@
 
 # 👨‍💻 Thiago de Almeida Masseto
 
-**Estudante de Desenvolvimento de Sistemas | Back-end, Mobile & Front-end**  
+**Tecnico em Desenvolvimento de Sistemas | Back-end, Mobile & Front-end**  
 📍 Jundiaí - SP, Brasil
 
 [![Email](https://img.shields.io/badge/Email-thimasseto%40outlook.com-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:thimasseto@outlook.com)
@@ -18,7 +18,7 @@
 
 ### 🧠 Sobre mim
 
-Sou estudante de **Desenvolvimento de Sistemas** com foco principal em **Back-end**, apaixonado por entender a arquitetura por trás das aplicações e construir APIs eficientes, organizadas e escaláveis.
+Sou tecnico de **Desenvolvimento de Sistemas** com foco principal em **Back-end**, apaixonado por entender a arquitetura por trás das aplicações e construir APIs eficientes, organizadas e escaláveis.
 
 Além da base sólida em **Python (FastAPI)**, **Java** e **SQL**, também desenvolvo aplicações **Mobile com Flutter/Dart** e interfaces **Web modernas com TypeScript/Next.js, HTML, CSS e JavaScript**, o que me dá uma visão completa do ciclo de desenvolvimento de software.
 
@@ -70,7 +70,7 @@ Além da base sólida em **Python (FastAPI)**, **Java** e **SQL**, também desen
 
 ### 🧠 About Me
 
-I am a **Systems Development** student focused on **Back-end development**, passionate about understanding application architecture and building clean, efficient, and scalable APIs.
+I am a **Systems Development** technician focused on **Back-end development**, passionate about understanding application architecture and building clean, efficient, and scalable APIs.
 
 Alongside a solid foundation in **Python (FastAPI)**, **Java**, and **SQL**, I also build **Mobile apps with Flutter/Dart** and **modern Web interfaces with TypeScript/Next.js, HTML, CSS, and JavaScript**, giving me an end-to-end perspective on software development.
 
